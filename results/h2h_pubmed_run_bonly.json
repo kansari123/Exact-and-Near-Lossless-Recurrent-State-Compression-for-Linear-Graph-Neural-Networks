@@ -1,0 +1,30 @@
+{
+ "name": "pubmed",
+ "n": 19717,
+ "r0": 6,
+ "M": [
+  3,
+  5,
+  6,
+  12,
+  198,
+  395,
+  986
+ ],
+ "full": {
+  "test": 0.779
+ },
+ "arenaA": {},
+ "arenaB": {
+  "mB": 986,
+  "acc": {
+   "random": 0.339,
+   "kmeansP": 0.737,
+   "hec": 0.18,
+   "convmatch_lite": 0.457,
+   "gnnmor": 0.76,
+   "gnnmor_r_used": 96
+  }
+ },
+ "walltime_s": 203.03
+}

@@ -1,0 +1,106 @@
+{
+ "name": "ogbn-arxiv",
+ "n": 169343,
+ "classes": 40,
+ "sgc": {
+  "train": 0.7066999483181403,
+  "val": 0.6998221416826068,
+  "test": 0.6905540810238051
+ },
+ "s1": {
+  "rank": 117,
+  "max_abs_dev": 1.880096078821225e-11,
+  "agreement": 1.0,
+  "compression": 1447.3760683760684
+ },
+ "s2": {
+  "rstar": 94,
+  "sweep": [
+   {
+    "r": 29,
+    "test_acc": 0.6394872744480793,
+    "relF_test": 0.23265041526037203
+   },
+   {
+    "r": 58,
+    "test_acc": 0.6727979754336152,
+    "relF_test": 0.11691538361515551
+   },
+   {
+    "r": 94,
+    "test_acc": 0.6872209534390881,
+    "relF_test": 0.035909487929145514
+   },
+   {
+    "r": 117,
+    "test_acc": 0.6905540810238051,
+    "relF_test": 1.3054322065783926e-13
+   }
+  ],
+  "control_relF": 0.9999746454579737
+ },
+ "s3": {
+  "q_eff": 24,
+  "r": 936,
+  "basis_matvecs_registered": 960,
+  "basis_matvecs_measured": 897,
+  "cg_total_barred": 5181,
+  "cg_targets_reached": true,
+  "rungs": [
+   {
+    "alpha": 0.05,
+    "relF": 4.221052789594121e-05,
+    "barred": false,
+    "agreement": 0.9999527586023633
+   },
+   {
+    "alpha": 0.1,
+    "relF": 9.911601910899242e-07,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 1108
+   },
+   {
+    "alpha": 0.15,
+    "relF": 4.2346806648017745e-08,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 1085
+   },
+   {
+    "alpha": 0.2,
+    "relF": 2.3834278976942515e-09,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 1078
+   },
+   {
+    "alpha": 0.3,
+    "relF": 1.0780103651773933e-11,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 1076
+   },
+   {
+    "alpha": 0.5,
+    "relF": 3.6475571045875165e-13,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 834
+   }
+  ]
+ },
+ "meta": {
+  "seed": 434343,
+  "K": 2,
+  "q_h3": 24,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "dtype": "float64",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.0.2",
+  "dataset": "ogbn-arxiv",
+  "amendment_s1": "row normalization skipped for OGB features"
+ },
+ "walltime_s": 110.14
+}

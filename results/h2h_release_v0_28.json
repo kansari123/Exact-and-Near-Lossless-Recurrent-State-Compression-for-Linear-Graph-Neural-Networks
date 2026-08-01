@@ -1,0 +1,1411 @@
+{
+  "release": "v0.28",
+  "criterion": "test accuracy within one percentage point of the full fixed model",
+  "dimension_protocol": {
+    "description": "The archived experiments used a common requested budget m. At every shared point m <= r0, all methods use actual dimension m. For m > r0, GNN-MOR is already exact and has only r0 numerically active directions; competing methods were explored at larger tested dimensions, so those cells are not called matched-dimension points.",
+    "publication_rule": "Report first tested successful dimension, never an untested minimum or a dimension claimed to be required."
+  },
+  "invalidated_method": "convmatch_lite_v1",
+  "reason": "The legacy lazy-priority-queue implementation could accept obsolete contraction costs; those cells are excluded from every release claim.",
+  "datasets": {
+    "cora": {
+      "n": 2708,
+      "classes": 7,
+      "K": 2,
+      "r0": 18,
+      "snapshot_column_count": 21,
+      "tested_budgets": [
+        9,
+        15,
+        18,
+        28,
+        36,
+        55,
+        136
+      ],
+      "largest_tested_budget": 136,
+      "full": {
+        "test": 0.795
+      },
+      "arenaA": {
+        "9": {
+          "gnnmor": {
+            "acc": 0.755,
+            "agree": 0.909,
+            "relF": 0.23684906271893744,
+            "dimension_accounting": {
+              "requested_budget": 9,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 9
+            }
+          },
+          "vng": {
+            "acc": 0.705,
+            "agree": 0.783,
+            "relF": 0.5367635409427528,
+            "dimension_accounting": {
+              "requested_budget": 9,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 9
+            }
+          },
+          "kmeansP": {
+            "acc": 0.569,
+            "agree": 0.587,
+            "relF": 0.7648047313761327,
+            "dimension_accounting": {
+              "requested_budget": 9,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 9
+            }
+          },
+          "hec": {
+            "acc": 0.318,
+            "agree": 0.279,
+            "relF": 0.9746842181435466,
+            "dimension_accounting": {
+              "requested_budget": 9,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 9
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9829313120901857,
+            "dimension_accounting": {
+              "requested_budget": 9,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 9
+            }
+          }
+        },
+        "15": {
+          "gnnmor": {
+            "acc": 0.786,
+            "agree": 0.974,
+            "relF": 0.08510933445772535,
+            "dimension_accounting": {
+              "requested_budget": 15,
+              "historical_implemented_dimension": 15,
+              "numerically_active_dimension": 15
+            }
+          },
+          "vng": {
+            "acc": 0.66,
+            "agree": 0.757,
+            "relF": 0.5818838816508546,
+            "dimension_accounting": {
+              "requested_budget": 15,
+              "historical_implemented_dimension": 15,
+              "numerically_active_dimension": 15
+            }
+          },
+          "kmeansP": {
+            "acc": 0.662,
+            "agree": 0.678,
+            "relF": 0.6983773368790929,
+            "dimension_accounting": {
+              "requested_budget": 15,
+              "historical_implemented_dimension": 15,
+              "numerically_active_dimension": 15
+            }
+          },
+          "hec": {
+            "acc": 0.314,
+            "agree": 0.289,
+            "relF": 0.9671702034873634,
+            "dimension_accounting": {
+              "requested_budget": 15,
+              "historical_implemented_dimension": 15,
+              "numerically_active_dimension": 15
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9828867821324218,
+            "dimension_accounting": {
+              "requested_budget": 15,
+              "historical_implemented_dimension": 15,
+              "numerically_active_dimension": 15
+            }
+          }
+        },
+        "18": {
+          "gnnmor": {
+            "acc": 0.795,
+            "agree": 1.0,
+            "relF": 3.610481840493543e-13,
+            "dimension_accounting": {
+              "requested_budget": 18,
+              "historical_implemented_dimension": 18,
+              "numerically_active_dimension": 18
+            }
+          },
+          "vng": {
+            "acc": 0.672,
+            "agree": 0.766,
+            "relF": 0.579868576413663,
+            "dimension_accounting": {
+              "requested_budget": 18,
+              "historical_implemented_dimension": 18,
+              "numerically_active_dimension": 18
+            }
+          },
+          "kmeansP": {
+            "acc": 0.704,
+            "agree": 0.69,
+            "relF": 0.678563008699582,
+            "dimension_accounting": {
+              "requested_budget": 18,
+              "historical_implemented_dimension": 18,
+              "numerically_active_dimension": 18
+            }
+          },
+          "hec": {
+            "acc": 0.32,
+            "agree": 0.286,
+            "relF": 0.957981386832856,
+            "dimension_accounting": {
+              "requested_budget": 18,
+              "historical_implemented_dimension": 18,
+              "numerically_active_dimension": 18
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9830067498898024,
+            "dimension_accounting": {
+              "requested_budget": 18,
+              "historical_implemented_dimension": 18,
+              "numerically_active_dimension": 18
+            }
+          }
+        },
+        "28": {
+          "gnnmor": {
+            "acc": 0.795,
+            "agree": 1.0,
+            "relF": 3.0987095305787146e-15,
+            "dimension_accounting": {
+              "requested_budget": 28,
+              "historical_implemented_dimension": 21,
+              "numerically_active_dimension": 18
+            }
+          },
+          "vng": {
+            "acc": 0.726,
+            "agree": 0.82,
+            "relF": 0.5082400404274217,
+            "dimension_accounting": {
+              "requested_budget": 28,
+              "historical_implemented_dimension": 28,
+              "numerically_active_dimension": 28
+            }
+          },
+          "kmeansP": {
+            "acc": 0.672,
+            "agree": 0.705,
+            "relF": 0.639711241286807,
+            "dimension_accounting": {
+              "requested_budget": 28,
+              "historical_implemented_dimension": 28,
+              "numerically_active_dimension": 28
+            }
+          },
+          "hec": {
+            "acc": 0.323,
+            "agree": 0.303,
+            "relF": 0.9479375084954501,
+            "dimension_accounting": {
+              "requested_budget": 28,
+              "historical_implemented_dimension": 28,
+              "numerically_active_dimension": 28
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9826945537693386,
+            "dimension_accounting": {
+              "requested_budget": 28,
+              "historical_implemented_dimension": 28,
+              "numerically_active_dimension": 28
+            }
+          }
+        },
+        "36": {
+          "gnnmor": {
+            "acc": 0.795,
+            "agree": 1.0,
+            "relF": 3.0987095305787146e-15,
+            "dimension_accounting": {
+              "requested_budget": 36,
+              "historical_implemented_dimension": 21,
+              "numerically_active_dimension": 18
+            }
+          },
+          "vng": {
+            "acc": 0.741,
+            "agree": 0.828,
+            "relF": 0.4861494934316481,
+            "dimension_accounting": {
+              "requested_budget": 36,
+              "historical_implemented_dimension": 36,
+              "numerically_active_dimension": 36
+            }
+          },
+          "kmeansP": {
+            "acc": 0.732,
+            "agree": 0.765,
+            "relF": 0.6544282125626513,
+            "dimension_accounting": {
+              "requested_budget": 36,
+              "historical_implemented_dimension": 36,
+              "numerically_active_dimension": 36
+            }
+          },
+          "hec": {
+            "acc": 0.323,
+            "agree": 0.303,
+            "relF": 0.9420907918579609,
+            "dimension_accounting": {
+              "requested_budget": 36,
+              "historical_implemented_dimension": 36,
+              "numerically_active_dimension": 36
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9826407689111486,
+            "dimension_accounting": {
+              "requested_budget": 36,
+              "historical_implemented_dimension": 36,
+              "numerically_active_dimension": 36
+            }
+          }
+        },
+        "55": {
+          "gnnmor": {
+            "acc": 0.795,
+            "agree": 1.0,
+            "relF": 3.0987095305787146e-15,
+            "dimension_accounting": {
+              "requested_budget": 55,
+              "historical_implemented_dimension": 21,
+              "numerically_active_dimension": 18
+            }
+          },
+          "vng": {
+            "acc": 0.75,
+            "agree": 0.828,
+            "relF": 0.49087828655766597,
+            "dimension_accounting": {
+              "requested_budget": 55,
+              "historical_implemented_dimension": 55,
+              "numerically_active_dimension": 55
+            }
+          },
+          "kmeansP": {
+            "acc": 0.76,
+            "agree": 0.797,
+            "relF": 0.5982440160630187,
+            "dimension_accounting": {
+              "requested_budget": 55,
+              "historical_implemented_dimension": 55,
+              "numerically_active_dimension": 55
+            }
+          },
+          "hec": {
+            "acc": 0.341,
+            "agree": 0.335,
+            "relF": 0.9246814860164713,
+            "dimension_accounting": {
+              "requested_budget": 55,
+              "historical_implemented_dimension": 55,
+              "numerically_active_dimension": 55
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9822004649127515,
+            "dimension_accounting": {
+              "requested_budget": 55,
+              "historical_implemented_dimension": 55,
+              "numerically_active_dimension": 55
+            }
+          }
+        },
+        "136": {
+          "gnnmor": {
+            "acc": 0.795,
+            "agree": 1.0,
+            "relF": 3.0987095305787146e-15,
+            "dimension_accounting": {
+              "requested_budget": 136,
+              "historical_implemented_dimension": 21,
+              "numerically_active_dimension": 18
+            }
+          },
+          "vng": {
+            "acc": 0.768,
+            "agree": 0.852,
+            "relF": 0.44137723156081615,
+            "dimension_accounting": {
+              "requested_budget": 136,
+              "historical_implemented_dimension": 136,
+              "numerically_active_dimension": 136
+            }
+          },
+          "kmeansP": {
+            "acc": 0.767,
+            "agree": 0.821,
+            "relF": 0.4993780099659921,
+            "dimension_accounting": {
+              "requested_budget": 136,
+              "historical_implemented_dimension": 136,
+              "numerically_active_dimension": 136
+            }
+          },
+          "hec": {
+            "acc": 0.35,
+            "agree": 0.353,
+            "relF": 0.9191106565088323,
+            "dimension_accounting": {
+              "requested_budget": 136,
+              "historical_implemented_dimension": 136,
+              "numerically_active_dimension": 136
+            }
+          },
+          "random": {
+            "acc": 0.319,
+            "agree": 0.274,
+            "relF": 0.9815666114050282,
+            "dimension_accounting": {
+              "requested_budget": 136,
+              "historical_implemented_dimension": 136,
+              "numerically_active_dimension": 136
+            }
+          }
+        }
+      },
+      "arenaB": {
+        "mB": 136,
+        "acc": {
+          "gnnmor": 0.697,
+          "kmeansP": 0.7,
+          "hec": 0.118,
+          "random": 0.156,
+          "gnnmor_r_used": 96
+        }
+      },
+      "first_tested_success": {
+        "gnnmor": {
+          "requested_budget": 15,
+          "historical_implemented_dimension": 15,
+          "numerically_active_dimension": 15,
+          "test_accuracy": 0.786,
+          "criterion_threshold": 0.785
+        },
+        "vng": null,
+        "kmeansP": null,
+        "hec": null,
+        "random": null
+      },
+      "best_tested_point": {
+        "gnnmor": {
+          "requested_budget": 18,
+          "historical_implemented_dimension": 18,
+          "numerically_active_dimension": 18,
+          "test_accuracy": 0.795,
+          "accuracy_gap_percentage_points": 0.0
+        },
+        "vng": {
+          "requested_budget": 136,
+          "historical_implemented_dimension": 136,
+          "numerically_active_dimension": 136,
+          "test_accuracy": 0.768,
+          "accuracy_gap_percentage_points": 2.7000000000000024
+        },
+        "kmeansP": {
+          "requested_budget": 136,
+          "historical_implemented_dimension": 136,
+          "numerically_active_dimension": 136,
+          "test_accuracy": 0.767,
+          "accuracy_gap_percentage_points": 2.8000000000000025
+        },
+        "hec": {
+          "requested_budget": 136,
+          "historical_implemented_dimension": 136,
+          "numerically_active_dimension": 136,
+          "test_accuracy": 0.35,
+          "accuracy_gap_percentage_points": 44.50000000000001
+        },
+        "random": {
+          "requested_budget": 9,
+          "historical_implemented_dimension": 9,
+          "numerically_active_dimension": 9,
+          "test_accuracy": 0.319,
+          "accuracy_gap_percentage_points": 47.6
+        }
+      },
+      "first_tested_dimension_within_1pp": {
+        "gnnmor": 15,
+        "vng": null,
+        "kmeansP": null,
+        "hec": null,
+        "random": null
+      }
+    },
+    "lastfm": {
+      "n": 7624,
+      "classes": 18,
+      "K": 2,
+      "r0": 51,
+      "snapshot_column_count": 54,
+      "tested_budgets": [
+        26,
+        41,
+        51,
+        77,
+        102,
+        153,
+        382
+      ],
+      "largest_tested_budget": 382,
+      "full": {
+        "test": 0.7418735224586288
+      },
+      "arenaA": {
+        "26": {
+          "gnnmor": {
+            "acc": 0.7219267139479906,
+            "agree": 0.89701536643026,
+            "relF": 0.23638561471862757,
+            "dimension_accounting": {
+              "requested_budget": 26,
+              "historical_implemented_dimension": 26,
+              "numerically_active_dimension": 26
+            }
+          },
+          "vng": {
+            "acc": 0.7299054373522459,
+            "agree": 0.95774231678487,
+            "relF": 0.19339127407566017,
+            "dimension_accounting": {
+              "requested_budget": 26,
+              "historical_implemented_dimension": 26,
+              "numerically_active_dimension": 26
+            }
+          },
+          "kmeansP": {
+            "acc": 0.3385047281323877,
+            "agree": 0.324468085106383,
+            "relF": 0.783130977839173,
+            "dimension_accounting": {
+              "requested_budget": 26,
+              "historical_implemented_dimension": 26,
+              "numerically_active_dimension": 26
+            }
+          },
+          "hec": {
+            "acc": 0.21453900709219859,
+            "agree": 0.18395390070921985,
+            "relF": 0.9716008303601285,
+            "dimension_accounting": {
+              "requested_budget": 26,
+              "historical_implemented_dimension": 26,
+              "numerically_active_dimension": 26
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9710526077799169,
+            "dimension_accounting": {
+              "requested_budget": 26,
+              "historical_implemented_dimension": 26,
+              "numerically_active_dimension": 26
+            }
+          }
+        },
+        "41": {
+          "gnnmor": {
+            "acc": 0.7346335697399528,
+            "agree": 0.9629137115839244,
+            "relF": 0.08747540992726965,
+            "dimension_accounting": {
+              "requested_budget": 41,
+              "historical_implemented_dimension": 41,
+              "numerically_active_dimension": 41
+            }
+          },
+          "vng": {
+            "acc": 0.727098108747045,
+            "agree": 0.9555260047281324,
+            "relF": 0.18882660219651512,
+            "dimension_accounting": {
+              "requested_budget": 41,
+              "historical_implemented_dimension": 41,
+              "numerically_active_dimension": 41
+            }
+          },
+          "kmeansP": {
+            "acc": 0.3414598108747045,
+            "agree": 0.3259456264775414,
+            "relF": 0.7195788433288609,
+            "dimension_accounting": {
+              "requested_budget": 41,
+              "historical_implemented_dimension": 41,
+              "numerically_active_dimension": 41
+            }
+          },
+          "hec": {
+            "acc": 0.21557328605200946,
+            "agree": 0.18543144208037826,
+            "relF": 0.9716790692985071,
+            "dimension_accounting": {
+              "requested_budget": 41,
+              "historical_implemented_dimension": 41,
+              "numerically_active_dimension": 41
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9711158651104842,
+            "dimension_accounting": {
+              "requested_budget": 41,
+              "historical_implemented_dimension": 41,
+              "numerically_active_dimension": 41
+            }
+          }
+        },
+        "51": {
+          "gnnmor": {
+            "acc": 0.7418735224586288,
+            "agree": 1.0,
+            "relF": 4.753823697419814e-13,
+            "dimension_accounting": {
+              "requested_budget": 51,
+              "historical_implemented_dimension": 51,
+              "numerically_active_dimension": 51
+            }
+          },
+          "vng": {
+            "acc": 0.7300531914893617,
+            "agree": 0.9578900709219859,
+            "relF": 0.17533547511041167,
+            "dimension_accounting": {
+              "requested_budget": 51,
+              "historical_implemented_dimension": 51,
+              "numerically_active_dimension": 51
+            }
+          },
+          "kmeansP": {
+            "acc": 0.4157801418439716,
+            "agree": 0.39819739952718675,
+            "relF": 0.6781465794510492,
+            "dimension_accounting": {
+              "requested_budget": 51,
+              "historical_implemented_dimension": 51,
+              "numerically_active_dimension": 51
+            }
+          },
+          "hec": {
+            "acc": 0.2154255319148936,
+            "agree": 0.18587470449172577,
+            "relF": 0.972206803896337,
+            "dimension_accounting": {
+              "requested_budget": 51,
+              "historical_implemented_dimension": 51,
+              "numerically_active_dimension": 51
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9710185094067455,
+            "dimension_accounting": {
+              "requested_budget": 51,
+              "historical_implemented_dimension": 51,
+              "numerically_active_dimension": 51
+            }
+          }
+        },
+        "77": {
+          "gnnmor": {
+            "acc": 0.7418735224586288,
+            "agree": 1.0,
+            "relF": 4.0458072501944415e-15,
+            "dimension_accounting": {
+              "requested_budget": 77,
+              "historical_implemented_dimension": 54,
+              "numerically_active_dimension": 51
+            }
+          },
+          "vng": {
+            "acc": 0.7307919621749409,
+            "agree": 0.9606973995271868,
+            "relF": 0.18164635773766344,
+            "dimension_accounting": {
+              "requested_budget": 77,
+              "historical_implemented_dimension": 77,
+              "numerically_active_dimension": 77
+            }
+          },
+          "kmeansP": {
+            "acc": 0.43439716312056736,
+            "agree": 0.4280437352245863,
+            "relF": 0.6490047907052039,
+            "dimension_accounting": {
+              "requested_budget": 77,
+              "historical_implemented_dimension": 77,
+              "numerically_active_dimension": 77
+            }
+          },
+          "hec": {
+            "acc": 0.21645981087470448,
+            "agree": 0.18882978723404256,
+            "relF": 0.9739782249251366,
+            "dimension_accounting": {
+              "requested_budget": 77,
+              "historical_implemented_dimension": 77,
+              "numerically_active_dimension": 77
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9709698049385737,
+            "dimension_accounting": {
+              "requested_budget": 77,
+              "historical_implemented_dimension": 77,
+              "numerically_active_dimension": 77
+            }
+          }
+        },
+        "102": {
+          "gnnmor": {
+            "acc": 0.7418735224586288,
+            "agree": 1.0,
+            "relF": 4.0458072501944415e-15,
+            "dimension_accounting": {
+              "requested_budget": 102,
+              "historical_implemented_dimension": 54,
+              "numerically_active_dimension": 51
+            }
+          },
+          "vng": {
+            "acc": 0.7337470449172577,
+            "agree": 0.9624704491725768,
+            "relF": 0.181080818385787,
+            "dimension_accounting": {
+              "requested_budget": 102,
+              "historical_implemented_dimension": 102,
+              "numerically_active_dimension": 102
+            }
+          },
+          "kmeansP": {
+            "acc": 0.4747340425531915,
+            "agree": 0.46941489361702127,
+            "relF": 0.6253570028568514,
+            "dimension_accounting": {
+              "requested_budget": 102,
+              "historical_implemented_dimension": 102,
+              "numerically_active_dimension": 102
+            }
+          },
+          "hec": {
+            "acc": 0.21852836879432624,
+            "agree": 0.191193853427896,
+            "relF": 0.9770468932804046,
+            "dimension_accounting": {
+              "requested_budget": 102,
+              "historical_implemented_dimension": 102,
+              "numerically_active_dimension": 102
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9712075801787862,
+            "dimension_accounting": {
+              "requested_budget": 102,
+              "historical_implemented_dimension": 102,
+              "numerically_active_dimension": 102
+            }
+          }
+        },
+        "153": {
+          "gnnmor": {
+            "acc": 0.7418735224586288,
+            "agree": 1.0,
+            "relF": 4.0458072501944415e-15,
+            "dimension_accounting": {
+              "requested_budget": 153,
+              "historical_implemented_dimension": 54,
+              "numerically_active_dimension": 51
+            }
+          },
+          "vng": {
+            "acc": 0.7330082742316785,
+            "agree": 0.9629137115839244,
+            "relF": 0.17250652239535189,
+            "dimension_accounting": {
+              "requested_budget": 153,
+              "historical_implemented_dimension": 153,
+              "numerically_active_dimension": 153
+            }
+          },
+          "kmeansP": {
+            "acc": 0.4450354609929078,
+            "agree": 0.4739952718676123,
+            "relF": 0.5993234664897107,
+            "dimension_accounting": {
+              "requested_budget": 153,
+              "historical_implemented_dimension": 153,
+              "numerically_active_dimension": 153
+            }
+          },
+          "hec": {
+            "acc": 0.21971040189125296,
+            "agree": 0.1950354609929078,
+            "relF": 0.9852570967853407,
+            "dimension_accounting": {
+              "requested_budget": 153,
+              "historical_implemented_dimension": 153,
+              "numerically_active_dimension": 153
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9711360925944414,
+            "dimension_accounting": {
+              "requested_budget": 153,
+              "historical_implemented_dimension": 153,
+              "numerically_active_dimension": 153
+            }
+          }
+        },
+        "382": {
+          "gnnmor": {
+            "acc": 0.7418735224586288,
+            "agree": 1.0,
+            "relF": 4.0458072501944415e-15,
+            "dimension_accounting": {
+              "requested_budget": 382,
+              "historical_implemented_dimension": 54,
+              "numerically_active_dimension": 51
+            }
+          },
+          "vng": {
+            "acc": 0.7362588652482269,
+            "agree": 0.9723699763593381,
+            "relF": 0.1338779004432116,
+            "dimension_accounting": {
+              "requested_budget": 382,
+              "historical_implemented_dimension": 382,
+              "numerically_active_dimension": 382
+            }
+          },
+          "kmeansP": {
+            "acc": 0.557033096926714,
+            "agree": 0.5766843971631206,
+            "relF": 0.5371367407993753,
+            "dimension_accounting": {
+              "requested_budget": 382,
+              "historical_implemented_dimension": 382,
+              "numerically_active_dimension": 382
+            }
+          },
+          "hec": {
+            "acc": 0.22709810874704492,
+            "agree": 0.21143617021276595,
+            "relF": 1.1501901058066621,
+            "dimension_accounting": {
+              "requested_budget": 382,
+              "historical_implemented_dimension": 382,
+              "numerically_active_dimension": 382
+            }
+          },
+          "random": {
+            "acc": 0.21365248226950354,
+            "agree": 0.18188534278959811,
+            "relF": 0.9709902661236688,
+            "dimension_accounting": {
+              "requested_budget": 382,
+              "historical_implemented_dimension": 382,
+              "numerically_active_dimension": 382
+            }
+          }
+        }
+      },
+      "arenaB": {
+        "mB": 382,
+        "acc": {
+          "gnnmor": 0.4868498817966903,
+          "kmeansP": 0.30865839243498816,
+          "hec": 0.1464243498817967,
+          "random": 0.06530732860520094,
+          "gnnmor_r_used": 96
+        }
+      },
+      "first_tested_success": {
+        "gnnmor": {
+          "requested_budget": 41,
+          "historical_implemented_dimension": 41,
+          "numerically_active_dimension": 41,
+          "test_accuracy": 0.7346335697399528,
+          "criterion_threshold": 0.7318735224586288
+        },
+        "vng": {
+          "requested_budget": 102,
+          "historical_implemented_dimension": 102,
+          "numerically_active_dimension": 102,
+          "test_accuracy": 0.7337470449172577,
+          "criterion_threshold": 0.7318735224586288
+        },
+        "kmeansP": null,
+        "hec": null,
+        "random": null
+      },
+      "best_tested_point": {
+        "gnnmor": {
+          "requested_budget": 51,
+          "historical_implemented_dimension": 51,
+          "numerically_active_dimension": 51,
+          "test_accuracy": 0.7418735224586288,
+          "accuracy_gap_percentage_points": 0.0
+        },
+        "vng": {
+          "requested_budget": 382,
+          "historical_implemented_dimension": 382,
+          "numerically_active_dimension": 382,
+          "test_accuracy": 0.7362588652482269,
+          "accuracy_gap_percentage_points": 0.5614657210401885
+        },
+        "kmeansP": {
+          "requested_budget": 382,
+          "historical_implemented_dimension": 382,
+          "numerically_active_dimension": 382,
+          "test_accuracy": 0.557033096926714,
+          "accuracy_gap_percentage_points": 18.484042553191482
+        },
+        "hec": {
+          "requested_budget": 382,
+          "historical_implemented_dimension": 382,
+          "numerically_active_dimension": 382,
+          "test_accuracy": 0.22709810874704492,
+          "accuracy_gap_percentage_points": 51.47754137115839
+        },
+        "random": {
+          "requested_budget": 26,
+          "historical_implemented_dimension": 26,
+          "numerically_active_dimension": 26,
+          "test_accuracy": 0.21365248226950354,
+          "accuracy_gap_percentage_points": 52.82210401891253
+        }
+      },
+      "first_tested_dimension_within_1pp": {
+        "gnnmor": 41,
+        "vng": 102,
+        "kmeansP": null,
+        "hec": null,
+        "random": null
+      }
+    },
+    "pubmed": {
+      "n": 19717,
+      "classes": 3,
+      "K": 2,
+      "r0": 6,
+      "snapshot_column_count": 9,
+      "tested_budgets": [
+        3,
+        5,
+        6,
+        12,
+        198,
+        395,
+        986
+      ],
+      "largest_tested_budget": 986,
+      "full": {
+        "test": 0.779
+      },
+      "arenaA": {
+        "3": {
+          "gnnmor": {
+            "acc": 0.766,
+            "agree": 0.917,
+            "relF": 0.25287484168570623,
+            "dimension_accounting": {
+              "requested_budget": 3,
+              "historical_implemented_dimension": 3,
+              "numerically_active_dimension": 3
+            }
+          },
+          "vng": {
+            "acc": 0.68,
+            "agree": 0.772,
+            "relF": 0.682635265020156,
+            "dimension_accounting": {
+              "requested_budget": 3,
+              "historical_implemented_dimension": 3,
+              "numerically_active_dimension": 3
+            }
+          },
+          "kmeansP": {
+            "acc": 0.533,
+            "agree": 0.568,
+            "relF": 0.8389478711785153,
+            "dimension_accounting": {
+              "requested_budget": 3,
+              "historical_implemented_dimension": 3,
+              "numerically_active_dimension": 3
+            }
+          },
+          "hec": {
+            "acc": 0.408,
+            "agree": 0.37,
+            "relF": 0.9779457267188849,
+            "dimension_accounting": {
+              "requested_budget": 3,
+              "historical_implemented_dimension": 3,
+              "numerically_active_dimension": 3
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.9783912772749362,
+            "dimension_accounting": {
+              "requested_budget": 3,
+              "historical_implemented_dimension": 3,
+              "numerically_active_dimension": 3
+            }
+          }
+        },
+        "5": {
+          "gnnmor": {
+            "acc": 0.777,
+            "agree": 0.975,
+            "relF": 0.11732166110702086,
+            "dimension_accounting": {
+              "requested_budget": 5,
+              "historical_implemented_dimension": 5,
+              "numerically_active_dimension": 5
+            }
+          },
+          "vng": {
+            "acc": 0.695,
+            "agree": 0.788,
+            "relF": 0.581468305404629,
+            "dimension_accounting": {
+              "requested_budget": 5,
+              "historical_implemented_dimension": 5,
+              "numerically_active_dimension": 5
+            }
+          },
+          "kmeansP": {
+            "acc": 0.63,
+            "agree": 0.665,
+            "relF": 0.7411650376770421,
+            "dimension_accounting": {
+              "requested_budget": 5,
+              "historical_implemented_dimension": 5,
+              "numerically_active_dimension": 5
+            }
+          },
+          "hec": {
+            "acc": 0.409,
+            "agree": 0.371,
+            "relF": 0.9777081235913415,
+            "dimension_accounting": {
+              "requested_budget": 5,
+              "historical_implemented_dimension": 5,
+              "numerically_active_dimension": 5
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.978404935060459,
+            "dimension_accounting": {
+              "requested_budget": 5,
+              "historical_implemented_dimension": 5,
+              "numerically_active_dimension": 5
+            }
+          }
+        },
+        "6": {
+          "gnnmor": {
+            "acc": 0.779,
+            "agree": 1.0,
+            "relF": 1.5729300625383389e-13,
+            "dimension_accounting": {
+              "requested_budget": 6,
+              "historical_implemented_dimension": 6,
+              "numerically_active_dimension": 6
+            }
+          },
+          "vng": {
+            "acc": 0.716,
+            "agree": 0.816,
+            "relF": 0.5489966372713572,
+            "dimension_accounting": {
+              "requested_budget": 6,
+              "historical_implemented_dimension": 6,
+              "numerically_active_dimension": 6
+            }
+          },
+          "kmeansP": {
+            "acc": 0.63,
+            "agree": 0.638,
+            "relF": 0.7470590762198045,
+            "dimension_accounting": {
+              "requested_budget": 6,
+              "historical_implemented_dimension": 6,
+              "numerically_active_dimension": 6
+            }
+          },
+          "hec": {
+            "acc": 0.409,
+            "agree": 0.371,
+            "relF": 0.9772441270503961,
+            "dimension_accounting": {
+              "requested_budget": 6,
+              "historical_implemented_dimension": 6,
+              "numerically_active_dimension": 6
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.9783618340385593,
+            "dimension_accounting": {
+              "requested_budget": 6,
+              "historical_implemented_dimension": 6,
+              "numerically_active_dimension": 6
+            }
+          }
+        },
+        "12": {
+          "gnnmor": {
+            "acc": 0.779,
+            "agree": 1.0,
+            "relF": 5.3925938255408695e-15,
+            "dimension_accounting": {
+              "requested_budget": 12,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 6
+            }
+          },
+          "vng": {
+            "acc": 0.735,
+            "agree": 0.834,
+            "relF": 0.5091889612827493,
+            "dimension_accounting": {
+              "requested_budget": 12,
+              "historical_implemented_dimension": 12,
+              "numerically_active_dimension": 12
+            }
+          },
+          "kmeansP": {
+            "acc": 0.618,
+            "agree": 0.687,
+            "relF": 0.7204116311551266,
+            "dimension_accounting": {
+              "requested_budget": 12,
+              "historical_implemented_dimension": 12,
+              "numerically_active_dimension": 12
+            }
+          },
+          "hec": {
+            "acc": 0.41,
+            "agree": 0.372,
+            "relF": 0.9763050432287147,
+            "dimension_accounting": {
+              "requested_budget": 12,
+              "historical_implemented_dimension": 12,
+              "numerically_active_dimension": 12
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.9781719669475213,
+            "dimension_accounting": {
+              "requested_budget": 12,
+              "historical_implemented_dimension": 12,
+              "numerically_active_dimension": 12
+            }
+          }
+        },
+        "198": {
+          "gnnmor": {
+            "acc": 0.779,
+            "agree": 1.0,
+            "relF": 5.3925938255408695e-15,
+            "dimension_accounting": {
+              "requested_budget": 198,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 6
+            }
+          },
+          "vng": {
+            "acc": 0.745,
+            "agree": 0.891,
+            "relF": 0.37379717783829725,
+            "dimension_accounting": {
+              "requested_budget": 198,
+              "historical_implemented_dimension": 198,
+              "numerically_active_dimension": 198
+            }
+          },
+          "kmeansP": {
+            "acc": 0.759,
+            "agree": 0.841,
+            "relF": 0.5003732097018032,
+            "dimension_accounting": {
+              "requested_budget": 198,
+              "historical_implemented_dimension": 198,
+              "numerically_active_dimension": 198
+            }
+          },
+          "hec": {
+            "acc": 0.428,
+            "agree": 0.396,
+            "relF": 0.9650819584759668,
+            "dimension_accounting": {
+              "requested_budget": 198,
+              "historical_implemented_dimension": 198,
+              "numerically_active_dimension": 198
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.9781211809337826,
+            "dimension_accounting": {
+              "requested_budget": 198,
+              "historical_implemented_dimension": 198,
+              "numerically_active_dimension": 198
+            }
+          }
+        },
+        "395": {
+          "gnnmor": {
+            "acc": 0.779,
+            "agree": 1.0,
+            "relF": 5.3925938255408695e-15,
+            "dimension_accounting": {
+              "requested_budget": 395,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 6
+            }
+          },
+          "vng": {
+            "acc": 0.757,
+            "agree": 0.907,
+            "relF": 0.349637685176652,
+            "dimension_accounting": {
+              "requested_budget": 395,
+              "historical_implemented_dimension": 395,
+              "numerically_active_dimension": 395
+            }
+          },
+          "kmeansP": {
+            "acc": 0.765,
+            "agree": 0.867,
+            "relF": 0.47282407750384364,
+            "dimension_accounting": {
+              "requested_budget": 395,
+              "historical_implemented_dimension": 395,
+              "numerically_active_dimension": 395
+            }
+          },
+          "hec": {
+            "acc": 0.442,
+            "agree": 0.414,
+            "relF": 0.9747459367713083,
+            "dimension_accounting": {
+              "requested_budget": 395,
+              "historical_implemented_dimension": 395,
+              "numerically_active_dimension": 395
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.9791236092930927,
+            "dimension_accounting": {
+              "requested_budget": 395,
+              "historical_implemented_dimension": 395,
+              "numerically_active_dimension": 395
+            }
+          }
+        },
+        "986": {
+          "gnnmor": {
+            "acc": 0.779,
+            "agree": 1.0,
+            "relF": 5.3925938255408695e-15,
+            "dimension_accounting": {
+              "requested_budget": 986,
+              "historical_implemented_dimension": 9,
+              "numerically_active_dimension": 6
+            }
+          },
+          "vng": {
+            "acc": 0.768,
+            "agree": 0.917,
+            "relF": 0.32455801232839077,
+            "dimension_accounting": {
+              "requested_budget": 986,
+              "historical_implemented_dimension": 986,
+              "numerically_active_dimension": 986
+            }
+          },
+          "kmeansP": {
+            "acc": 0.767,
+            "agree": 0.885,
+            "relF": 0.44084748672841617,
+            "dimension_accounting": {
+              "requested_budget": 986,
+              "historical_implemented_dimension": 986,
+              "numerically_active_dimension": 986
+            }
+          },
+          "hec": {
+            "acc": 0.455,
+            "agree": 0.495,
+            "relF": 1.116331209303432,
+            "dimension_accounting": {
+              "requested_budget": 986,
+              "historical_implemented_dimension": 986,
+              "numerically_active_dimension": 986
+            }
+          },
+          "random": {
+            "acc": 0.407,
+            "agree": 0.369,
+            "relF": 0.9765276311637968,
+            "dimension_accounting": {
+              "requested_budget": 986,
+              "historical_implemented_dimension": 986,
+              "numerically_active_dimension": 986
+            }
+          }
+        }
+      },
+      "arenaB": {
+        "mB": 986,
+        "acc": {
+          "gnnmor": 0.76,
+          "kmeansP": 0.737,
+          "hec": 0.18,
+          "random": 0.339,
+          "gnnmor_r_used": 96
+        }
+      },
+      "first_tested_success": {
+        "gnnmor": {
+          "requested_budget": 5,
+          "historical_implemented_dimension": 5,
+          "numerically_active_dimension": 5,
+          "test_accuracy": 0.777,
+          "criterion_threshold": 0.769
+        },
+        "vng": null,
+        "kmeansP": null,
+        "hec": null,
+        "random": null
+      },
+      "best_tested_point": {
+        "gnnmor": {
+          "requested_budget": 6,
+          "historical_implemented_dimension": 6,
+          "numerically_active_dimension": 6,
+          "test_accuracy": 0.779,
+          "accuracy_gap_percentage_points": 0.0
+        },
+        "vng": {
+          "requested_budget": 986,
+          "historical_implemented_dimension": 986,
+          "numerically_active_dimension": 986,
+          "test_accuracy": 0.768,
+          "accuracy_gap_percentage_points": 1.100000000000001
+        },
+        "kmeansP": {
+          "requested_budget": 986,
+          "historical_implemented_dimension": 986,
+          "numerically_active_dimension": 986,
+          "test_accuracy": 0.767,
+          "accuracy_gap_percentage_points": 1.200000000000001
+        },
+        "hec": {
+          "requested_budget": 986,
+          "historical_implemented_dimension": 986,
+          "numerically_active_dimension": 986,
+          "test_accuracy": 0.455,
+          "accuracy_gap_percentage_points": 32.4
+        },
+        "random": {
+          "requested_budget": 3,
+          "historical_implemented_dimension": 3,
+          "numerically_active_dimension": 3,
+          "test_accuracy": 0.407,
+          "accuracy_gap_percentage_points": 37.2
+        }
+      },
+      "first_tested_dimension_within_1pp": {
+        "gnnmor": 5,
+        "vng": null,
+        "kmeansP": null,
+        "hec": null,
+        "random": null
+      }
+    }
+  },
+  "cross_dataset_conclusion": {
+    "only_method_with_a_tested_success_on_all_three": "gnnmor",
+    "method_has_tested_success_by_dataset": {
+      "gnnmor": {
+        "cora": true,
+        "lastfm": true,
+        "pubmed": true
+      },
+      "vng": {
+        "cora": false,
+        "lastfm": true,
+        "pubmed": false
+      },
+      "kmeansP": {
+        "cora": false,
+        "lastfm": false,
+        "pubmed": false
+      },
+      "hec": {
+        "cora": false,
+        "lastfm": false,
+        "pubmed": false
+      },
+      "random": {
+        "cora": false,
+        "lastfm": false,
+        "pubmed": false
+      }
+    },
+    "vng_lastfm_first_tested_success_dimension": 102,
+    "gnnmor_lastfm_first_tested_success_dimension": 41,
+    "ratio_of_first_tested_success_dimensions_on_lastfm": 2.4878048780487805,
+    "interpretation": "GNN-MOR has a tested operating point within the criterion on all three graphs. VNG has one only on LastFM, first appearing at tested dimension 102; the three partition controls have none on the tested grids. These are discrete-sweep observations, not proofs of the methods' minimum required dimensions."
+  }
+}

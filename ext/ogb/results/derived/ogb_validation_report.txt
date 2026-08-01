@@ -1,0 +1,25 @@
+INDEPENDENT OGB RESULT VALIDATION
+==================================
+Dataset: ogbn-arxiv
+  numerical rank / centered ceiling: 117 / 117
+  exact max absolute final error: 2.230e-11
+  exact agreement: 100.000000%
+  full-rank strict aggregate/final flags: False / False
+  full-rank roundoff-aware aggregate/final flags: True / True
+  included in theorem-bound validation: False
+  truncated error/lower-bound range: 1.012884 to 1.024661
+  optimizer: success=False, iterations=300, message=STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Dataset: ogbn-products
+  numerical rank / centered ceiling: 126 / 138
+  exact max absolute final error: 1.055e-09
+  exact agreement: 100.000000%
+  full-rank strict aggregate/final flags: False / False
+  full-rank roundoff-aware aggregate/final flags: True / True
+  included in theorem-bound validation: False
+  truncated error/lower-bound range: 1.016893 to 1.020739
+  optimizer: success=False, iterations=300, message=STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Publication rule: use only these independent records for OGB exactness, accuracy, truncation, and certificates.
+Publication rule: omit the full numerical-rank point from error/lower-bound claims and plots.
+Publication rule: numerical rank is tolerance-defined, not an algebraic rank certificate.

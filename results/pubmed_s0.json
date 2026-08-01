@@ -1,0 +1,101 @@
+{
+ "name": "pubmed",
+ "n": 19717,
+ "classes": 3,
+ "sgc": {
+  "train": 1.0,
+  "val": 0.77,
+  "test": 0.779
+ },
+ "s1": {
+  "rank": 6,
+  "max_abs_dev": 8.668621376273222e-12,
+  "agreement": 1.0,
+  "compression": 3286.1666666666665
+ },
+ "s2": {
+  "rstar": 5,
+  "sweep": [
+   {
+    "r": 2,
+    "test_acc": 0.75,
+    "relF_test": 0.3052361533217683
+   },
+   {
+    "r": 3,
+    "test_acc": 0.766,
+    "relF_test": 0.25287484168570623
+   },
+   {
+    "r": 5,
+    "test_acc": 0.777,
+    "relF_test": 0.11732166110702086
+   },
+   {
+    "r": 6,
+    "test_acc": 0.779,
+    "relF_test": 1.5729300625383389e-13
+   }
+  ],
+  "control_relF": 0.999930290224912
+ },
+ "s3": {
+  "q_eff": 24,
+  "r": 48,
+  "basis_matvecs_registered": 72,
+  "basis_matvecs_measured": 46,
+  "cg_total_barred": 378,
+  "cg_targets_reached": true,
+  "rungs": [
+   {
+    "alpha": 0.05,
+    "relF": 0.00011856102671319208,
+    "barred": false,
+    "agreement": 1.0
+   },
+   {
+    "alpha": 0.1,
+    "relF": 2.663818763648158e-06,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 78
+   },
+   {
+    "alpha": 0.15,
+    "relF": 1.1806204114601803e-07,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 78
+   },
+   {
+    "alpha": 0.2,
+    "relF": 7.039636062075731e-09,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 78
+   },
+   {
+    "alpha": 0.3,
+    "relF": 3.5450044955091826e-11,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 78
+   },
+   {
+    "alpha": 0.5,
+    "relF": 1.9703808068256217e-13,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 66
+   }
+  ]
+ },
+ "meta": {
+  "seed": 434343,
+  "K": 2,
+  "q_h3": 24,
+  "numpy": "2.4.4",
+  "scipy": "1.17.1"
+ },
+ "walltime_s": 37.88
+}

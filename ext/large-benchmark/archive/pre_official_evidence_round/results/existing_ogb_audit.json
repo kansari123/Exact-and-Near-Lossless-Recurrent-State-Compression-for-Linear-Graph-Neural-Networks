@@ -1,0 +1,116 @@
+[
+  {
+    "dataset": "ogbn-arxiv",
+    "n": 169343,
+    "classes": 40,
+    "K": 2,
+    "recorded_numerical_snapshot_rank": 117,
+    "strict_exact_minimal_order_verified": false,
+    "verification_gap": "singular values/tail were not saved; discarded directions may be tiny rather than algebraically zero",
+    "class_width_upper_bound": 120,
+    "rank_utilization_pct": 97.5,
+    "exact_max_abs_dev": 1.880096078821225e-11,
+    "exact_argmax_agreement_pct": 100.0,
+    "reported_n_over_r": 1447.3760683760684,
+    "full_test_accuracy_pct": 69.05540810238051,
+    "basis_float32_MiB": 75.65116882324219,
+    "basis_float64_MiB": 151.30233764648438,
+    "logits_float32_MiB": 25.839691162109375,
+    "logits_float64_MiB": 51.67938232421875,
+    "moment_table_float32_MiB": 77.51907348632812,
+    "moment_table_float64_MiB": 155.03814697265625,
+    "basis_to_logits_ratio": 2.927711803853717,
+    "basis_to_moment_table_ratio": 0.9759039346179057,
+    "walltime_s_reported": 110.14,
+    "device_reported": "Tesla T4",
+    "dtype_reported": "float64",
+    "fresh_execution_this_session": false,
+    "truncation_sweep": [
+      {
+        "r": 29,
+        "fraction_of_exact_rank_pct": 24.786324786324787,
+        "test_accuracy_pct": 63.94872744480793,
+        "accuracy_drop_pp": 5.106680657572582,
+        "relF_test": 0.23265041526037203
+      },
+      {
+        "r": 58,
+        "fraction_of_exact_rank_pct": 49.572649572649574,
+        "test_accuracy_pct": 67.27979754336152,
+        "accuracy_drop_pp": 1.775610559018992,
+        "relF_test": 0.11691538361515551
+      },
+      {
+        "r": 94,
+        "fraction_of_exact_rank_pct": 80.34188034188034,
+        "test_accuracy_pct": 68.7220953439088,
+        "accuracy_drop_pp": 0.3333127584717044,
+        "relF_test": 0.035909487929145514
+      },
+      {
+        "r": 117,
+        "fraction_of_exact_rank_pct": 100.0,
+        "test_accuracy_pct": 69.05540810238051,
+        "accuracy_drop_pp": 0.0,
+        "relF_test": 1.3054322065783926e-13
+      }
+    ]
+  },
+  {
+    "dataset": "ogbn-products",
+    "n": 2449029,
+    "classes": 47,
+    "K": 2,
+    "recorded_numerical_snapshot_rank": 126,
+    "strict_exact_minimal_order_verified": false,
+    "verification_gap": "singular values/tail were not saved; discarded directions may be tiny rather than algebraically zero",
+    "class_width_upper_bound": 141,
+    "rank_utilization_pct": 89.36170212765957,
+    "exact_max_abs_dev": 6.257323548197746e-10,
+    "exact_argmax_agreement_pct": 100.0,
+    "reported_n_over_r": 19436.738095238095,
+    "full_test_accuracy_pct": 69.630485144985,
+    "basis_float32_MiB": 1177.2134857177734,
+    "basis_float64_MiB": 2354.426971435547,
+    "logits_float32_MiB": 439.0882987976074,
+    "logits_float64_MiB": 878.1765975952148,
+    "moment_table_float32_MiB": 1317.2648963928223,
+    "moment_table_float64_MiB": 2634.5297927856445,
+    "basis_to_logits_ratio": 2.681040439796361,
+    "basis_to_moment_table_ratio": 0.893680146598787,
+    "walltime_s_reported": 132.76,
+    "device_reported": "NVIDIA A100-SXM4-80GB",
+    "dtype_reported": "float64",
+    "fresh_execution_this_session": false,
+    "truncation_sweep": [
+      {
+        "r": 31,
+        "fraction_of_exact_rank_pct": 24.603174603174605,
+        "test_accuracy_pct": 58.26371351200651,
+        "accuracy_drop_pp": 11.36677163297849,
+        "relF_test": 0.31516079142499703
+      },
+      {
+        "r": 63,
+        "fraction_of_exact_rank_pct": 50.0,
+        "test_accuracy_pct": 67.11933671051032,
+        "accuracy_drop_pp": 2.511148434474675,
+        "relF_test": 0.11052763639593238
+      },
+      {
+        "r": 101,
+        "fraction_of_exact_rank_pct": 80.15873015873017,
+        "test_accuracy_pct": 69.58859802872995,
+        "accuracy_drop_pp": 0.04188711625504604,
+        "relF_test": 0.02048493351576185
+      },
+      {
+        "r": 126,
+        "fraction_of_exact_rank_pct": 100.0,
+        "test_accuracy_pct": 69.630485144985,
+        "accuracy_drop_pp": 0.0,
+        "relF_test": 1.2199446535939437e-13
+      }
+    ]
+  }
+]

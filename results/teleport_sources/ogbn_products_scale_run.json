@@ -1,0 +1,106 @@
+{
+ "name": "ogbn-products",
+ "n": 2449029,
+ "classes": 47,
+ "sgc": {
+  "train": 0.8866871805304783,
+  "val": 0.8704574930702134,
+  "test": 0.69630485144985
+ },
+ "s1": {
+  "rank": 126,
+  "max_abs_dev": 6.257323548197746e-10,
+  "agreement": 1.0,
+  "compression": 19436.738095238095
+ },
+ "s2": {
+  "rstar": 101,
+  "sweep": [
+   {
+    "r": 31,
+    "test_acc": 0.5826371351200651,
+    "relF_test": 0.31516079142499703
+   },
+   {
+    "r": 63,
+    "test_acc": 0.6711933671051032,
+    "relF_test": 0.11052763639593238
+   },
+   {
+    "r": 101,
+    "test_acc": 0.6958859802872995,
+    "relF_test": 0.02048493351576185
+   },
+   {
+    "r": 126,
+    "test_acc": 0.69630485144985,
+    "relF_test": 1.2199446535939437e-13
+   }
+  ],
+  "control_relF": 0.9999994004997617
+ },
+ "s3": {
+  "q_eff": 12,
+  "r": 504,
+  "basis_matvecs_registered": 564,
+  "basis_matvecs_measured": 462,
+  "cg_total_barred": 3335,
+  "cg_targets_reached": true,
+  "rungs": [
+   {
+    "alpha": 0.05,
+    "relF": 0.011119780944282029,
+    "barred": false,
+    "agreement": 0.9944226875222792
+   },
+   {
+    "alpha": 0.1,
+    "relF": 0.0016998662799514051,
+    "barred": true,
+    "agreement": 0.9990273696228178,
+    "cg_matvecs": 684
+   },
+   {
+    "alpha": 0.15,
+    "relF": 0.0003572769912891752,
+    "barred": true,
+    "agreement": 0.999765621395255,
+    "cg_matvecs": 673
+   },
+   {
+    "alpha": 0.2,
+    "relF": 8.620160233493101e-05,
+    "barred": true,
+    "agreement": 0.99993997621098,
+    "cg_matvecs": 662
+   },
+   {
+    "alpha": 0.3,
+    "relF": 5.8885338656286636e-06,
+    "barred": true,
+    "agreement": 0.9999955084239509,
+    "cg_matvecs": 658
+   },
+   {
+    "alpha": 0.5,
+    "relF": 2.3175903133080818e-08,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 658
+   }
+  ]
+ },
+ "meta": {
+  "seed": 434343,
+  "K": 2,
+  "q_h3": 12,
+  "device": "cuda",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "dtype": "float64",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.0.2",
+  "dataset": "ogbn-products",
+  "amendment_s1": "row normalization skipped for OGB features"
+ },
+ "walltime_s": 132.76
+}

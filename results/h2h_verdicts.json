@@ -1,0 +1,23 @@
+{
+ "cora": {
+  "ca1": true,
+  "ca2": true,
+  "kill": false,
+  "ca3": true,
+  "cb1": true
+ },
+ "lastfm": {
+  "ca1": false,
+  "ca2": false,
+  "kill": false,
+  "ca3": true,
+  "cb1": true
+ },
+ "pubmed": {
+  "ca1": true,
+  "ca2": true,
+  "kill": false,
+  "ca3": true,
+  "cb1": true
+ }
+}

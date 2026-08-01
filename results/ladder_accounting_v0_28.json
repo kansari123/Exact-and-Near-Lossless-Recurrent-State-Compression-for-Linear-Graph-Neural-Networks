@@ -1,0 +1,202 @@
+[
+  {
+    "dataset": "cora",
+    "n": 2708,
+    "classes": 7,
+    "numerical_snapshot_rank": 18,
+    "exact_rank": 18,
+    "state_dimension_reduction": 150.44444444444446,
+    "evaluated_teleport_values": 6,
+    "evaluated_alphas": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "costed_teleport_values": 5,
+    "costed_alphas": [
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "excluded_from_cg_cost": [
+      0.05
+    ],
+    "barred_rungs": 5,
+    "serial_cg_solves": 35,
+    "legacy_registered_basis_matvecs": 168,
+    "basis_expansion_matvecs": 138,
+    "projection_matvecs": 144,
+    "complete_reduced_setup_matvecs": 282,
+    "legacy_cg_matvecs": 868,
+    "removed_zero_initial_guess_matvecs": 35,
+    "corrected_serial_cg_matvecs": 833,
+    "legacy_registered_ratio": 5.166666666666667,
+    "corrected_serial_cg_over_complete_setup": 2.9539007092198584,
+    "scope": "sparse operator applications only; dense reduced solves, decoding, setup memory traffic, and wall time are excluded"
+  },
+  {
+    "dataset": "lastfm",
+    "n": 7624,
+    "classes": 18,
+    "numerical_snapshot_rank": 51,
+    "exact_rank": 51,
+    "state_dimension_reduction": 149.49019607843138,
+    "evaluated_teleport_values": 6,
+    "evaluated_alphas": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "costed_teleport_values": 5,
+    "costed_alphas": [
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "excluded_from_cg_cost": [
+      0.05
+    ],
+    "barred_rungs": 5,
+    "serial_cg_solves": 90,
+    "legacy_registered_basis_matvecs": 432,
+    "basis_expansion_matvecs": 391,
+    "projection_matvecs": 408,
+    "complete_reduced_setup_matvecs": 799,
+    "legacy_cg_matvecs": 2398,
+    "removed_zero_initial_guess_matvecs": 90,
+    "corrected_serial_cg_matvecs": 2308,
+    "legacy_registered_ratio": 5.550925925925926,
+    "corrected_serial_cg_over_complete_setup": 2.888610763454318,
+    "scope": "sparse operator applications only; dense reduced solves, decoding, setup memory traffic, and wall time are excluded"
+  },
+  {
+    "dataset": "pubmed",
+    "n": 19717,
+    "classes": 3,
+    "numerical_snapshot_rank": 6,
+    "exact_rank": 6,
+    "state_dimension_reduction": 3286.1666666666665,
+    "evaluated_teleport_values": 6,
+    "evaluated_alphas": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "costed_teleport_values": 5,
+    "costed_alphas": [
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "excluded_from_cg_cost": [
+      0.05
+    ],
+    "barred_rungs": 5,
+    "serial_cg_solves": 15,
+    "legacy_registered_basis_matvecs": 72,
+    "basis_expansion_matvecs": 46,
+    "projection_matvecs": 48,
+    "complete_reduced_setup_matvecs": 94,
+    "legacy_cg_matvecs": 378,
+    "removed_zero_initial_guess_matvecs": 15,
+    "corrected_serial_cg_matvecs": 363,
+    "legacy_registered_ratio": 5.25,
+    "corrected_serial_cg_over_complete_setup": 3.8617021276595747,
+    "scope": "sparse operator applications only; dense reduced solves, decoding, setup memory traffic, and wall time are excluded"
+  },
+  {
+    "dataset": "ogbn-arxiv",
+    "n": 169343,
+    "classes": 40,
+    "numerical_snapshot_rank": 117,
+    "exact_rank": 117,
+    "state_dimension_reduction": 1447.3760683760684,
+    "evaluated_teleport_values": 6,
+    "evaluated_alphas": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "costed_teleport_values": 5,
+    "costed_alphas": [
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "excluded_from_cg_cost": [
+      0.05
+    ],
+    "barred_rungs": 5,
+    "serial_cg_solves": 200,
+    "legacy_registered_basis_matvecs": 960,
+    "basis_expansion_matvecs": 897,
+    "projection_matvecs": 936,
+    "complete_reduced_setup_matvecs": 1833,
+    "legacy_cg_matvecs": 5181,
+    "removed_zero_initial_guess_matvecs": 200,
+    "corrected_serial_cg_matvecs": 4981,
+    "legacy_registered_ratio": 5.396875,
+    "corrected_serial_cg_over_complete_setup": 2.717403164211675,
+    "scope": "sparse operator applications only; dense reduced solves, decoding, setup memory traffic, and wall time are excluded"
+  },
+  {
+    "dataset": "ogbn-products",
+    "n": 2449029,
+    "classes": 47,
+    "numerical_snapshot_rank": 126,
+    "exact_rank": 126,
+    "state_dimension_reduction": 19436.738095238095,
+    "evaluated_teleport_values": 6,
+    "evaluated_alphas": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "costed_teleport_values": 5,
+    "costed_alphas": [
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "excluded_from_cg_cost": [
+      0.05
+    ],
+    "barred_rungs": 5,
+    "serial_cg_solves": 235,
+    "legacy_registered_basis_matvecs": 564,
+    "basis_expansion_matvecs": 462,
+    "projection_matvecs": 504,
+    "complete_reduced_setup_matvecs": 966,
+    "legacy_cg_matvecs": 3335,
+    "removed_zero_initial_guess_matvecs": 235,
+    "corrected_serial_cg_matvecs": 3100,
+    "legacy_registered_ratio": 5.913120567375887,
+    "corrected_serial_cg_over_complete_setup": 3.209109730848861,
+    "scope": "sparse operator applications only; dense reduced solves, decoding, setup memory traffic, and wall time are excluded"
+  }
+]

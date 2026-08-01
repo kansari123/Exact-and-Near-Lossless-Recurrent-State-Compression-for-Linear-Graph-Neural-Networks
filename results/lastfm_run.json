@@ -1,0 +1,135 @@
+{
+ "name": "lastfm",
+ "n": 7624,
+ "classes": 18,
+ "sgc": {
+  "train": 0.5758426966292135,
+  "val": 0.368,
+  "test": 0.3322990543735225
+ },
+ "h1": {
+  "rank": 51,
+  "max_abs_dev": 4.3298697960381105e-15,
+  "agreement": 1.0,
+  "compression": 149.49019607843138
+ },
+ "h2": {
+  "sweep": [
+   {
+    "r": 8,
+    "test_acc": 0.14745862884160757,
+    "relF_test": 0.3260620824645402
+   },
+   {
+    "r": 16,
+    "test_acc": 0.2198581560283688,
+    "relF_test": 0.2081128883363982
+   },
+   {
+    "r": 24,
+    "test_acc": 0.2699468085106383,
+    "relF_test": 0.1475584638320189
+   },
+   {
+    "r": 32,
+    "test_acc": 0.2981678486997636,
+    "relF_test": 0.08237137712611621
+   },
+   {
+    "r": 51,
+    "test_acc": 0.3322990543735225,
+    "relF_test": 7.54954087519733e-15
+   }
+  ],
+  "rstar": 32,
+  "control_relF": 0.9996490578524458
+ },
+ "sgc_p32": {
+  "test": 0.02910756501182033,
+  "val": 0.022
+ },
+ "h2b": {
+  "rank": 96,
+  "sweep": [
+   {
+    "r": 16,
+    "test_acc": 0.01979905437352246
+   },
+   {
+    "r": 32,
+    "test_acc": 0.0199468085106383
+   },
+   {
+    "r": 64,
+    "test_acc": 0.024527186761229315
+   },
+   {
+    "r": 96,
+    "test_acc": 0.02910756501182033,
+    "design_max_abs_dev": 1.7208456881689926e-15,
+    "model_logit_dev_diag": 6.022959908591474e-15,
+    "model_agree_diag": 1.0
+   }
+  ]
+ },
+ "h3": {
+  "q_eff": 24,
+  "r": 408,
+  "basis_matvecs_registered": 432,
+  "basis_matvecs_measured": 391,
+  "cg_total_barred": 2480,
+  "cg_targets_reached": true,
+  "rungs": [
+   {
+    "alpha": 0.05,
+    "relF": 2.557060937184975e-06,
+    "barred": false,
+    "agreement": 1.0
+   },
+   {
+    "alpha": 0.1,
+    "relF": 9.893189621611749e-08,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 540
+   },
+   {
+    "alpha": 0.15,
+    "relF": 5.419414342047828e-09,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 520
+   },
+   {
+    "alpha": 0.2,
+    "relF": 3.532728660394534e-10,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 502
+   },
+   {
+    "alpha": 0.3,
+    "relF": 1.8212667016275716e-12,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 486
+   },
+   {
+    "alpha": 0.5,
+    "relF": 1.3657881068556071e-15,
+    "barred": true,
+    "agreement": 1.0,
+    "cg_matvecs": 432
+   }
+  ]
+ },
+ "meta": {
+  "seed": 434343,
+  "K": 2,
+  "q_h3": 24,
+  "p_pca": 32,
+  "numpy": "2.4.4",
+  "scipy": "1.17.1"
+ },
+ "walltime_s": 13.36
+}
