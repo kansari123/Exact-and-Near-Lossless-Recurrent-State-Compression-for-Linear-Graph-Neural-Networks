@@ -7,6 +7,12 @@ on:
     paths:
       - experiments/onpolicy_scan_real_activation_gha.py
       - .github/workflows/onpolicy_scan_critical_exp.yml
+  pull_request:
+    branches:
+      - main
+    paths:
+      - experiments/onpolicy_scan_real_activation_gha.py
+      - .github/workflows/onpolicy_scan_critical_exp.yml
   workflow_dispatch:
 
 permissions:
