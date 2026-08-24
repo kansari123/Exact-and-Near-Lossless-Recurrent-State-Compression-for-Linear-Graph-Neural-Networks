@@ -1,0 +1,73 @@
+name: OnPolicyScan TTT critical experiment
+
+on:
+  push:
+    branches:
+      - proofbridge-onpolicy-scan-critical-exp
+    paths:
+      - experiments/onpolicy_scan_real_activation_gha.py
+      - .github/workflows/onpolicy_scan_critical_exp.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONHASHSEED: "0"
+  OPENBLAS_NUM_THREADS: "2"
+  OMP_NUM_THREADS: "2"
+  MKL_NUM_THREADS: "2"
+
+jobs:
+  real-activation-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout isolated experiment branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install NumPy
+        run: python -m pip install --disable-pip-version-check "numpy>=1.26,<3"
+
+      - name: Download public TinyStories Llama checkpoint
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p model
+          curl -L --fail --retry 4 --retry-delay 2 \
+            https://github.com/treeform/llama2.nim/raw/refs/heads/master/stories15M.bin \
+            -o model/stories15M.bin
+          curl -L --fail --retry 4 --retry-delay 2 \
+            https://github.com/treeform/llama2.nim/raw/refs/heads/master/tokenizer.bin \
+            -o model/tokenizer.bin
+          ls -lh model
+          sha256sum model/* | tee model/SHA256SUMS.txt
+
+      - name: Run exact-scan, off-policy, and rank-growth experiment
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          python experiments/onpolicy_scan_real_activation_gha.py \
+            --model model/stories15M.bin \
+            --tokenizer model/tokenizer.bin \
+            --outdir results \
+            --seq-len 192 \
+            --chunk-size 12 \
+            --corruption 0.15 \
+            2>&1 | tee results/run.log
+          cp experiments/onpolicy_scan_real_activation_gha.py results/
+          cp model/SHA256SUMS.txt results/
+
+      - name: Upload auditable results
+        uses: actions/upload-artifact@v4
+        with:
+          name: onpolicy-scan-ttt-critical-real-activation
+          path: results/
+          if-no-files-found: error
+          retention-days: 7
